@@ -11,14 +11,15 @@ A full list of my publications can also be found on [Google Scholar](https://sch
 1. A Catalytic Algorithm for Transposing Unknown Qutrit Unitaries with Tight Query Bounds
     - **Yu-Ao Chen**
     - [arXiv:2610.12664](https://arxiv.org/abs/2610.12664)
-      
-2. Distilling Unitary Operations: A No-Go Theorem and Minimal Realization
-    - Jiayi Zhao, **Yu-Ao Chen**, Guocheng Zhen, Chengkai Zhu, Ranyiliu Chen, Xin Wang
-    - [arXiv:2604.01048](https://arxiv.org/abs/2604.01048)
 
-3. Quantum Entanglement Allocation through a Central Hub
+2. Quantum Entanglement Allocation through a Central Hub
     - **Yu-Ao Chen**, Xia Liu, Chenghong Zhu, Lei Zhang, Junyu Liu, Xin Wang
     - [arXiv:2409.08173](https://arxiv.org/abs/2409.08173)
+      
+3. Distilling Unitary Operations: A No-Go Theorem and Minimal Realization
+    - Jiayi Zhao, **Yu-Ao Chen**, Guocheng Zhen, Chengkai Zhu, Ranyiliu Chen, Xin Wang
+    - accepted as a SPECIAL ISSUE paper in [IEEE Journal of Selected Topics in Signal Processing](https://signalprocessingsociety.org/publications-resources/ieee-journal-selected-topics-signal-processing)
+    - [arXiv:2604.01048](https://arxiv.org/abs/2604.01048)
 
 4. Amortized Stabilizer Rényi Entropy of Quantum Dynamics
     - Chengkai Zhu, **Yu-Ao Chen**, Zanqiu Shen, Zhiping Liu, Zhan Yu, Xin Wang
