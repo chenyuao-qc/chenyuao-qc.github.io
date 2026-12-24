@@ -32,7 +32,16 @@ University of Science and Technology of China
 - **Research Associate**, AI Thurst, Information Hub, Hong Kong University of Science and Technology (Guangzhou), Nov. 2023-Oct. 2025
 - **Senior Researcher**, the Institute for Quantum Computing, Baidu Inc., Jul. 2020-Jul. 2023
 
-### Selected Publications
+### Selected Publications & Current Preprints
+
+1. Multi-Copy Inversion of an Unknown Qubit Unitary 
+    - **Yu-Ao Chen**
+    - [arXiv:2612.39346](https://arxiv.org/abs/2612.39346)
+      
+1. A Catalytic Algorithm for Transposing Unknown Qutrit Unitaries with Tight Query Bounds
+    - **Yu-Ao Chen**
+    - [arXiv:2610.12664](https://arxiv.org/abs/2610.12664)
+
 3. Power and limitations of distributed quantum state purification
     - Benchi Zhao, **Yu-Ao Chen**, Xuanqiang Zhao, Chengkai Zhu, Giulio Chiribella, Xin Wang
     - [Physical Review Letters 136, 090203(2026)](https://journals.aps.org/prl/abstract/10.1103/3bb1-pmtp)
