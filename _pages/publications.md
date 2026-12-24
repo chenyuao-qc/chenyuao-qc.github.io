@@ -7,7 +7,11 @@ redirect_from:
 ---
 
 A full list of my publications can also be found on [Google Scholar](https://scholar.google.com.hk/citations?user=xiy-cTYAAAAJ) or [arXiv](https://arxiv.org/a/chen_y_18.html) with author identifier chen_yu_18. 
-
+	
+1. Multi-Copy Inversion of an Unknown Qubit Unitary 
+    - **Yu-Ao Chen**
+    - [arXiv:2612.39346](https://arxiv.org/abs/2612.39346)
+      
 1. A Catalytic Algorithm for Transposing Unknown Qutrit Unitaries with Tight Query Bounds
     - **Yu-Ao Chen**
     - [arXiv:2610.12664](https://arxiv.org/abs/2610.12664)
