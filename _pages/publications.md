@@ -27,7 +27,7 @@ A full list of my publications can also be found on [Google Scholar](https://sch
 
 4. Amortized Stabilizer Rényi Entropy of Quantum Dynamics
     - Chengkai Zhu, **Yu-Ao Chen**, Zhiping Liu, Zhan Yu, Zanqiu Shen, Xin Wang
-    - accepted as a SPECIAL ISSUE paper in [IEEE Journal of Selected Topics in Signal Processing](https://ieeexplore.ieee.org/document/11868046)
+    - SPECIAL ISSUE paper in [IEEE Journal of Selected Topics in Signal Processing](https://ieeexplore.ieee.org/document/11868046)
     - [arXiv:2409.06659](https://arxiv.org/abs/2409.06659)
 
 1. Structure, Optimality, and Symmetry in Shadow Unitary Inversion
