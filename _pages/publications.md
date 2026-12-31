@@ -6,6 +6,13 @@ redirect_from:
   - /publications.html
 ---
 
+<style>
+@media (min-width: 1024px) {
+  #main { max-width: 1600px; }
+  #main .page { padding-right: 1.5rem; }
+}
+</style>
+
 A full list of my publications can also be found on [Google Scholar](https://scholar.google.com.hk/citations?user=xiy-cTYAAAAJ) or [arXiv](https://arxiv.org/a/chen_y_18.html) with author identifier chen_yu_18.
 
 <details open markdown="1">
