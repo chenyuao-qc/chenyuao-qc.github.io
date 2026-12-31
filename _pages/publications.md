@@ -118,7 +118,7 @@ A full list of my publications can also be found on [Google Scholar](https://sch
 <details open markdown="1">
 <summary style="cursor: pointer; font-size: 1.25em; font-weight: bold;">Preprints</summary>
 
-1. Transposing an Unknown Unitary Takes $\Theta(d\log d)$ Queries 
+1. Transposing an Unknown Unitary Takes $$\Theta(d\log d)$$ Queries 
     - **Yu-Ao Chen**
     - [arXiv:2612.48615](https://arxiv.org/abs/2612.48615)
 
@@ -153,11 +153,11 @@ A full list of my publications can also be found on [Google Scholar](https://sch
 
 These notes contain primarily AI-generated text and have undergone partial human review; complete human verification is pending.
 
-1. Catalytic Unitary Transposition with $d+1$ or $2d+1$ Queries per Use
+1. Catalytic Unitary Transposition with $$d+1$$ or $$2d+1$$ Queries per Use
     - **Yu-Ao Chen**
     - [hexagon:2612.13413v1](https://hexagonmath.org/2612.13413v1)
 
-2. Complete Classification of Unextendible Maximally Entangled Bases in $\mathbb{C}^3\otimes\mathbb{C}^3$
+2. Complete Classification of Unextendible Maximally Entangled Bases in $$\mathbb{C}^3\otimes\mathbb{C}^3$$
     - **Yu-Ao Chen**, Runyao Duan
     - [hexagon:2612.12919v1](https://hexagonmath.org/2612.12919v1)
 
