@@ -8,13 +8,18 @@ redirect_from:
 
 A full list of my publications can also be found on [Google Scholar](https://scholar.google.com.hk/citations?user=xiy-cTYAAAAJ) or [arXiv](https://arxiv.org/a/chen_y_18.html) with author identifier chen_yu_18. 
 	
+1. Transposing an Unknown Unitary Takes $\Theta(d\log d)$ Queries 
+    - **Yu-Ao Chen**
+    - [arXiv:2612.39346](https://arxiv.org/abs/2612.48615)
+	  
 1. Multi-Copy Inversion of an Unknown Qubit Unitary 
     - **Yu-Ao Chen**
     - [arXiv:2612.39346](https://arxiv.org/abs/2612.39346)
       
-1. A Catalytic Algorithm for Transposing Unknown Qutrit Unitaries with Tight Query Bounds
+1. Consuming Catalysts Cannot Beat the Processing Query Bounds for Unitary Transposition and Inversion
     - **Yu-Ao Chen**
-    - [arXiv:2610.12664](https://arxiv.org/abs/2610.12664)
+    - [arXiv:2610.12664v2](https://arxiv.org/abs/2610.12664v2)
+	- Previously titled “[A Catalytic Algorithm for Transposing Unknown Qutrit Unitaries with Tight Query Bounds](https://arxiv.org/abs/2610.12664v1)”.
 
 2. Quantum Entanglement Allocation through a Central Hub
     - **Yu-Ao Chen**, Xia Liu, Chenghong Zhu, Lei Zhang, Junyu Liu, Xin Wang
@@ -53,8 +58,9 @@ A full list of my publications can also be found on [Google Scholar](https://sch
 
 5. Quantum Algorithm for Reversing Unknown Unitary Evolutions
     - **Yu-Ao Chen**, Yin Mo, Yingjian Liu, Lei Zhang, Xin Wang
-    - [arXiv:2403.04704](https://arxiv.org/abs/2403.04704v2) 
+    - [arXiv:2403.04704](https://arxiv.org/abs/2403.04704v3) 
     - talks at [TQC2025](https://tqc.iaqi.org/2025/) and [QCTiP2025](https://qctip2025.com/), [long talk at AQIS2025](http://aqis-conf.org/2025/)
+	- Previously titled “[Quantum Advantage in Reversing Unknown Unitary Evolutions](https://arxiv.org/abs/2610.12664v1)”.
 
 6. Protocols and Trade-Offs of Quantum State Purification
     - Hongshun Yao$$^\#$$, **Yu-Ao Chen**$$^\#$$, Erdong Huang, Kaichu Chen, Honghao Fu, Xin Wang
