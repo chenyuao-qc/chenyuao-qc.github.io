@@ -8,7 +8,8 @@ redirect_from:
 
 A full list of my publications can also be found on [Google Scholar](https://scholar.google.com.hk/citations?user=xiy-cTYAAAAJ) or [arXiv](https://arxiv.org/a/chen_y_18.html) with author identifier chen_yu_18.
 
-## Peer-reviewed Publications
+<details open markdown="1">
+<summary style="cursor: pointer; font-size: 1.25em; font-weight: bold;">Peer-reviewed Publications</summary>
 
 1. Distilling Unitary Operations: A No-Go Theorem and Minimal Realization
     - Jiayi Zhao, **Yu-Ao Chen**, Guocheng Zhen, Chengkai Zhu, Ranyiliu Chen, Xin Wang
@@ -105,7 +106,10 @@ A full list of my publications can also be found on [Google Scholar](https://sch
     - [Proceedings of the 2017 ACM on International Symposium on Symbolic and Algebraic Computation, 93-100](https://dl.acm.org/doi/abs/10.1145/3087604.3087615)
     - [arXiv:1701.06248](https://arxiv.org/abs/1701.06248)
 
-## Preprints
+</details>
+
+<details open markdown="1">
+<summary style="cursor: pointer; font-size: 1.25em; font-weight: bold;">Preprints</summary>
 
 1. Transposing an Unknown Unitary Takes $\Theta(d\log d)$ Queries 
     - **Yu-Ao Chen**
@@ -134,3 +138,5 @@ A full list of my publications can also be found on [Google Scholar](https://sch
     - Kun Wang, **Yu-Ao Chen**, Xin Wang
     - [arXiv:2103.13856](https://arxiv.org/abs/2103.13856)
     - [talk at TQC2021](https://www.youtube.com/watch?v=4WEuHYunBFo)
+
+</details>
