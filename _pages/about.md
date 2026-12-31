@@ -34,6 +34,10 @@ University of Science and Technology of China
 
 ### Selected Publications & Current Preprints
 
+1. Transposing an Unknown Unitary Takes $\Theta(d\log d)$ Queries
+    - **Yu-Ao Chen**
+    - [arXiv:2612.48615](https://arxiv.org/abs/2612.48615)
+
 1. Multi-Copy Inversion of an Unknown Qubit Unitary 
     - **Yu-Ao Chen**
     - [arXiv:2612.39346](https://arxiv.org/abs/2612.39346)
